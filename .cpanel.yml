@@ -1,0 +1,7 @@
+
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/ichsango/public_html/
+    - /bin/cp index.html $DEPLOYPATH
+    - /bin/cp -r asset $DEPLOYPATH
